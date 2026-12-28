@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07T15:00:00Z",
+  "timezone": "America/Mexico_City",
+  "ticket_paths": ["../tickets/DS-101/state.json"],
+  "sources": [
+    {"id": "local:example-project", "success": true, "through": "2026-12-07T15:00:00Z"},
+    {"id": "linear:example-workspace", "success": false, "reason": "Example only: replace with the actual fetch outcome."}
+  ]
+}

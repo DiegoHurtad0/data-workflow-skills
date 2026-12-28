@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agile Ticket Lifecycle"
+  short_description: "Evidence-based ticket tracking for data science"
+  default_prompt: "Use $agile-ticket-lifecycle to review my tickets and prepare an evidence-backed daily update."
